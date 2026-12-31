@@ -76,4 +76,4 @@ end
 gem "devise"
 
 gem "letter_opener_web", "~> 3.0", group: :development
-gem "ruby_llm", "= 2.2.3"
+gem "ruby_llm", "2.3.0"
